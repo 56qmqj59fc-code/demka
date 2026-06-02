@@ -1,0 +1,8 @@
+<svg width="220" height="50" viewBox="0 0 220 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="50" height="50" rx="12" fill="#2F5BEA"></rect>
+<path d="M16 25H34" stroke="white" stroke-width="4" stroke-linecap="round"></path>
+<path d="M25 16V34" stroke="white" stroke-width="4" stroke-linecap="round"></path>
+<text x="65" y="33" fill="#1E293B" font-size="24" font-family="Arial" font-weight="700">
+Корочки.есть
+</text>
+</svg>
